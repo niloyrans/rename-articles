@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+rename_log.csv
+.DS_Store
+Thumbs.db
